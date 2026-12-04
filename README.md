@@ -67,8 +67,7 @@ cd frontend
 npm install
 npm run dev
 
-
-## Default Login
+7. Default Login
 
 1. The default user is created using the values configured in the backend `.env` file. Run `node seed.js` before logging in.
 2. As instructed one default user is already created in mongodb for login testing
